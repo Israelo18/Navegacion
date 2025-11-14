@@ -173,6 +173,7 @@ fun SearchContactScreen(navController: NavHostController, contactos: MutableList
             contactos
         } else contactos.filter {
             it.name.contains(consulta, ignoreCase = true)
+            it.phone.contains(consulta)
         }
     }
     Column(
@@ -223,6 +224,7 @@ fun DeleteContactScreen(navController: NavHostController, contactos: MutableList
             contactos
         } else contactos.filter {
             it.name.contains(consulta, ignoreCase = true)
+            it.phone.contains(consulta)
         }
     }
     Column(
