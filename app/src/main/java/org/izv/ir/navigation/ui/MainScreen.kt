@@ -172,7 +172,7 @@ fun SearchContactScreen(navController: NavHostController, contactos: MutableList
         if (consulta.isBlank()) {
             contactos
         } else contactos.filter {
-            it.name.contains(consulta, ignoreCase = true)
+            it.name.contains(consulta, ignoreCase = true) ||
             it.phone.contains(consulta)
         }
     }
@@ -223,7 +223,7 @@ fun DeleteContactScreen(navController: NavHostController, contactos: MutableList
         if (consulta.isBlank()) {
             contactos
         } else contactos.filter {
-            it.name.contains(consulta, ignoreCase = true)
+            it.name.contains(consulta, ignoreCase = true) ||
             it.phone.contains(consulta)
         }
     }
